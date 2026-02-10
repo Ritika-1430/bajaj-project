@@ -3,8 +3,8 @@ const router = express.Router();
 const { GoogleGenAI }= require("@google/genai");
 
 const email = "ritika1430.be23@chitkarauniversity.edu.in";
-const fibonacci = require('../controllers/fibonacci.js');
-const prime = require('../controllers/prime.js');
+const fibonacci = require('../controllers/Fibonacci.js');
+const prime = require('../controllers/Prime.js');
 const lcm = require('../controllers/Lcm.js');
 const hcf = require('../controllers/Hcf.js');
 
